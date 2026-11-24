@@ -1,0 +1,110 @@
+{
+ "slug": "emergency-preparedness-with-children",
+ "tool": null,
+ "sources": [
+  {
+   "title": "Gazeta Prawna – Plecak ewakuacyjny dla każdego domownika, także dziecka (RCB, „Poradnik bezpieczeństwa”)",
+   "url": "https://www.gazetaprawna.pl/urzad/sluzba-cywilna/artykuly/11316129,plecak-ewakuacyjny-moze-zdecydowac-o-pierwszych-godzinach-kryzysu-rcb.html"
+  },
+  {
+   "title": "Ready.gov – Coping with Disaster",
+   "url": "https://www.ready.gov/coping-disaster"
+  },
+  {
+   "title": "American Red Cross – How Families Can Prepare for Emergencies",
+   "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/teaching-kids-about-emergency-preparedness/how-families-can-prepare-for-emergencies.html"
+  },
+  {
+   "title": "NYC Emergency Management – Kids",
+   "url": "https://www.nyc.gov/site/em/ready/kids.page"
+  }
+ ],
+ "en": {
+  "slug": "emergency-preparedness-with-children",
+  "title": "How do you prepare for an emergency with children?",
+  "description": "Calm, practical steps for families: a bag for each child, involving kids in the plan, talking about emergencies, and keeping daily routines going.",
+  "summary": "Give each child a place in the plan: their own go-bag, a part in preparing, and calm conversations about what you would do. Official guidance stresses that children take their cues from how the adults around them react.",
+  "sections": [
+   {
+    "h": "Give every child their own bag",
+    "p": [
+     "Poland's government \"Poradnik bezpieczeństwa\" (prepared by the Interior Ministry, Defence Ministry and RCB) says every household member should have their own go-bag, children included. As reported in Gazeta Prawna, the contents should be adjusted to age, health, season and individual needs, so a child's bag is not a smaller copy of an adult's.",
+     "Because seasons and children change, it is worth looking through each bag from time to time. The basic water, food and kit lists are in our other guides; this page covers only what is different when children are involved."
+    ]
+   },
+   {
+    "h": "Involve children and practise the plan",
+    "p": [
+     "Ready.gov says that one way to build a sense of control and confidence in children before a disaster is to involve them in preparing the family plan. The Red Cross likewise suggests involving the whole family in preparation, such as assembling a kit, and notes that children can feel reassured knowing there is a plan in place.",
+     "NYC Emergency Management advises practising your household plan with your children and quizzing them about it. The Red Cross also suggests finding out what emergency plans your children's school, day care or other regular places have, so you can reinforce them at home. Our family communication plan guide covers contacts and meeting points in detail."
+    ]
+   },
+   {
+    "h": "Talking to children and keeping things steady",
+    "p": [
+     "The Red Cross says that discussing emergencies ahead of time helps reduce fear, particularly in younger children. NYC Emergency Management says feelings of fear are healthy and natural for adults and children, and that how you react gives children clues about how to act. It suggests telling children what you know, letting them ask as many questions as they like, encouraging them to describe how they feel, and reassuring them that they are safe.",
+     "Ready.gov notes that children's coping is often tied to the way their parents cope, and suggests hugs and touch and encouraging children to talk about their feelings. It also points out that some children who only see a disaster on television may become distressed, and the Red Cross suggests keeping young children away from TV news reports during recovery. NYC Emergency Management adds that children depend on daily routines, so when an emergency interrupts them, keeping familiar ones going where you can is likely to help.",
+     "If a child's distress continues, Ready.gov suggests seeking help from professional counsellors who deal with post-disaster stress."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should a child have their own emergency backpack?",
+    "a": "Poland's government \"Poradnik bezpieczeństwa\" says every household member should have one, including children. Gazeta Prawna reports that the contents should be adapted to age, health, season and individual needs, so check it from time to time."
+   },
+   {
+    "q": "How do I talk to my child about emergencies without frightening them?",
+    "a": "The Red Cross says talking ahead of time helps reduce fear, especially for younger children. NYC Emergency Management suggests telling children what you know, letting them ask questions and describe their feelings, and reassuring them that they are safe. Ready.gov notes that how parents cope strongly shapes how children cope."
+   },
+   {
+    "q": "How can I involve children in the family plan?",
+    "a": "Ready.gov says involving children in preparing the family plan can build their sense of control and confidence. NYC Emergency Management advises practising the plan with them and asking them questions about it, and the Red Cross suggests involving everyone in tasks such as assembling a kit."
+   }
+  ]
+ },
+ "pl": {
+  "slug": "przygotowanie-na-kryzys-z-dziecmi",
+  "title": "Jak przygotować się na sytuację kryzysową, gdy w domu są dzieci?",
+  "description": "Spokojne, praktyczne wskazówki dla rodzin: plecak dla każdego dziecka, włączenie dzieci w plan, rozmowa o zagrożeniach i zachowanie codziennych rytuałów.",
+  "summary": "Warto uwzględnić dziecko w planie: własny plecak, udział w przygotowaniach i spokojne rozmowy o tym, co zrobicie. Oficjalne zalecenia podkreślają, że dzieci biorą przykład z reakcji dorosłych.",
+  "sections": [
+   {
+    "h": "Własny plecak dla każdego dziecka",
+    "p": [
+     "Rządowy „Poradnik bezpieczeństwa” (przygotowany przez MSWiA, MON i RCB) wskazuje, że własny plecak ewakuacyjny powinien mieć każdy domownik, również dziecko. Jak podaje Gazeta Prawna, zawartość trzeba dostosować do wieku, stanu zdrowia, pory roku i indywidualnych potrzeb, więc plecak dziecka nie jest po prostu mniejszą kopią plecaka dorosłego.",
+     "Pory roku i dzieci się zmieniają, dlatego od czasu do czasu warto przejrzeć każdy plecak. Podstawowe listy wody, jedzenia i wyposażenia znajdziesz w innych naszych poradnikach; tutaj opisujemy tylko to, co dochodzi, gdy w domu są dzieci."
+    ]
+   },
+   {
+    "h": "Włącz dzieci w plan i ćwicz go razem z nimi",
+    "p": [
+     "Ready.gov pisze, że jednym ze sposobów na budowanie poczucia kontroli i pewności siebie u dzieci jeszcze przed kryzysem jest włączenie ich w przygotowanie rodzinnego planu. Czerwony Krzyż również zachęca, by angażować całą rodzinę, np. w pakowanie zestawu, i zauważa, że dzieci mogą czuć się spokojniej, wiedząc, że istnieje plan.",
+     "Urząd zarządzania kryzysowego Nowego Jorku (NYC Emergency Management) radzi przećwiczyć domowy plan z dziećmi i zadawać im pytania. Czerwony Krzyż sugeruje też sprawdzić, jakie plany awaryjne mają szkoła, przedszkole lub inne miejsca, w których dziecko regularnie przebywa, aby móc je utrwalać w domu. Kontakty i punkty spotkań opisujemy w poradniku o rodzinnym planie komunikacji."
+    ]
+   },
+   {
+    "h": "Rozmowa z dzieckiem i stałe rytuały",
+    "p": [
+     "Czerwony Krzyż pisze, że rozmowa z wyprzedzeniem zmniejsza lęk, zwłaszcza u młodszych dzieci. NYC Emergency Management zauważa, że strach jest naturalny zarówno u dorosłych, jak i dzieci, a Twoja reakcja podpowiada dziecku, jak ma się zachować. Radzi mówić dzieciom to, co wiadomo, pozwalać im zadawać dowolnie dużo pytań, zachęcać do opisywania uczuć i zapewniać, że są bezpieczne.",
+     "Ready.gov zwraca uwagę, że radzenie sobie dzieci jest często związane z tym, jak radzą sobie rodzice, i zachęca do przytulania oraz rozmów o uczuciach. Dodaje, że część dzieci, które widzą kryzys tylko w telewizji, może odczuwać niepokój, a Czerwony Krzyż sugeruje, by w okresie powrotu do normalności nie pozwalać małym dzieciom oglądać wiadomości o zdarzeniu. NYC Emergency Management dodaje, że dzieci potrzebują codziennych rytuałów, więc gdy kryzys je zaburza, warto tam, gdzie się da, zachować znane zwyczaje.",
+     "Jeśli trudne emocje dziecka się utrzymują, Ready.gov zaleca skorzystanie z pomocy specjalistów zajmujących się stresem po kryzysie."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Czy dziecko powinno mieć własny plecak ewakuacyjny?",
+    "a": "Rządowy „Poradnik bezpieczeństwa” wskazuje, że własny plecak powinien mieć każdy domownik, także dziecko. Według Gazety Prawnej zawartość trzeba dopasować do wieku, stanu zdrowia, pory roku i indywidualnych potrzeb, więc od czasu do czasu warto ją sprawdzić."
+   },
+   {
+    "q": "Jak rozmawiać z dzieckiem o zagrożeniach, żeby go nie przestraszyć?",
+    "a": "Czerwony Krzyż pisze, że rozmowa z wyprzedzeniem zmniejsza lęk, szczególnie u młodszych dzieci. NYC Emergency Management radzi mówić dzieciom to, co wiadomo, pozwalać im pytać i opisywać uczucia oraz zapewniać je, że są bezpieczne. Ready.gov podkreśla, że sposób radzenia sobie rodziców silnie wpływa na dzieci."
+   },
+   {
+    "q": "Jak włączyć dzieci w rodzinny plan?",
+    "a": "Ready.gov pisze, że włączenie dzieci w przygotowanie planu może budować ich poczucie kontroli i pewność siebie. NYC Emergency Management radzi ćwiczyć plan z dziećmi i zadawać im pytania, a Czerwony Krzyż proponuje wspólne zadania, np. pakowanie zestawu."
+   }
+  ]
+ }
+}
