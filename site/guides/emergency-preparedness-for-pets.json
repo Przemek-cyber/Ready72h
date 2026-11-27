@@ -1,0 +1,112 @@
+{
+ "slug": "emergency-preparedness-for-pets",
+ "tool": null,
+ "sources": [
+  {
+   "title": "Poradnik bezpieczeństwa – Zadbaj o zwierzęta (gov.pl / RCB)",
+   "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/zadbaj-o-zwierzeta"
+  },
+  {
+   "title": "Ready.gov – Prepare Your Pets for Disasters",
+   "url": "https://www.ready.gov/sites/default/files/2023-06/ready.gov_prepare-pets-for-disasters.pdf"
+  },
+  {
+   "title": "BBK – Vorsorgen für Krisen und Katastrophen",
+   "url": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  },
+  {
+   "title": "U.S. FDA – Take Care of Your Pets Before Disaster Strikes",
+   "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/take-care-your-pets-disaster-strikes"
+  }
+ ],
+ "en": {
+  "slug": "emergency-preparedness-for-pets",
+  "title": "How do you prepare your pets for an emergency?",
+  "description": "Calm, practical guidance for dogs, cats and other pets: what to store, how to identify and transport them, and what to plan before an evacuation.",
+  "summary": "Include your pet in your emergency plan: keep food, water and medicines for several days, make sure the animal is identifiable, and know in advance where you could take it if you have to leave home.",
+  "sections": [
+   {
+    "h": "Build a separate pet kit",
+    "p": [
+     "Poland's government Safety Guide (Poradnik bezpieczeństwa, RCB) asks you to prepare food, drinking water and medicines for your pet for a few days. It also says to keep the animal's health records, vaccination confirmations and medication information together in one place. For a household as a whole, Germany's BBK suggests aiming to cope for 10 days, notes that even 3 days of stock helps a lot, and reminds readers to think of their pets when planning.",
+     "If you have to leave home, the U.S. FDA advises taking at least a 1-week supply of food and fresh water for your pets, any medication they take, copies of vaccination and other medical records, and photos to help others identify them if you are separated. Ready.gov adds a photo of you together with your pet, which helps document ownership, and kit items appropriate to your pet's medical needs. We do not give medical advice here, so ask your vet what that means for your animal.",
+     "Ready.gov also suggests putting favourite toys, treats or bedding in the kit to reduce your pet's stress."
+    ]
+   },
+   {
+    "h": "Make your pet identifiable and ready to travel",
+    "p": [
+     "The Polish guide recommends that you microchip your pet and register it in a publicly accessible database, and that you attach the owner's contact details to the collar or harness. It also lists transport equipment to prepare: muzzle, collar, harness, lead, and a carrier or cage.",
+     "Ready.gov likewise says to make sure your pet is microchipped, keep your address and phone number up to date, and include an emergency contact outside your immediate area."
+    ]
+   },
+   {
+    "h": "Plan for evacuation and for staying put",
+    "p": [
+     "Ready.gov points out that many public shelters and hotels do not allow pets, so it advises knowing a safe place to take them before an emergency happens. The FDA suggests a list of pet-friendly motels or hotels, or a friend or relative who will let you bring your pets. Ready.gov also recommends agreeing with neighbours, friends or relatives who could care for or evacuate your pets if you cannot. You can add this to your family communication plan (see our separate guide).",
+     "The Polish guide says the owner is responsible for evacuating their animals, while the local crisis management centre coordinates evacuation. Ask your municipal office (urząd gminy) how this works in your area. The guide advises preparing animals for transport as soon as the services announce an evacuation order, and if evacuation is not possible, informing rescue services about animals left behind. If you must leave pets at home, the FDA suggests putting a rescue alert sticker on the door so people know animals are inside.",
+     "If you keep farm animals, the Polish guide advises preparing feed and water for 14 days and checking that farm buildings and fences can withstand bad weather."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How many days of pet food and water should I keep?",
+    "a": "The Polish Safety Guide says a few days. The FDA advises at least a 1-week supply when evacuating. Germany's BBK suggests households aim for 10 days, with 3 days already a big help, and asks you to remember pets in that planning. Choose a margin that is realistic for your home and storage space."
+   },
+   {
+    "q": "Should I microchip my pet?",
+    "a": "The Polish Safety Guide recommends microchipping and registering your pet in a publicly accessible database, plus putting the owner's contact details on the collar or harness. Ready.gov also advises microchipping and keeping your contact details up to date."
+   },
+   {
+    "q": "What if I cannot take my pet when evacuating?",
+    "a": "The Polish guide says to inform rescue services about animals left behind, and the FDA suggests a rescue alert sticker on the door. Follow the instructions of the authorities, and ask your municipal office about local arrangements in advance."
+   }
+  ]
+ },
+ "pl": {
+  "slug": "jak-przygotowac-zwierzeta-domowe-na-sytuacje-kryzysowa",
+  "title": "Jak przygotować zwierzęta domowe na sytuację kryzysową?",
+  "description": "Spokojne, praktyczne wskazówki dla psów, kotów i innych zwierząt: jakie zapasy mieć, jak oznakować zwierzę, czym je transportować i co zaplanować przed ewakuacją.",
+  "summary": "Uwzględnij zwierzę w planie kryzysowym: miej zapas karmy, wody i leków na kilka dni, zadbaj o jego oznakowanie i ustal wcześniej, dokąd mógłbyś je zabrać, gdy trzeba będzie opuścić dom.",
+  "sections": [
+   {
+    "h": "Zbuduj osobny zestaw dla zwierzaka",
+    "p": [
+     "Polski „Poradnik bezpieczeństwa” (RCB) zaleca przygotować dla zwierzęcia zapas karmy, wody pitnej i leków na kilka dni. Radzi też przechowywać w jednym miejscu dokumentację zdrowotną zwierzęcia, potwierdzenia szczepień i informacje o lekach. Dla całego gospodarstwa domowego niemiecki BBK proponuje, by dążyć do samodzielnego radzenia sobie przez 10 dni, zaznacza, że już zapas na 3 dni bardzo pomaga, i przypomina, by w planowaniu pamiętać o zwierzętach.",
+     "Gdy trzeba opuścić dom, amerykańska FDA radzi zabrać co najmniej tygodniowy zapas karmy i świeżej wody dla zwierząt, leki, które zwierzę przyjmuje, kopie książeczki szczepień i innej dokumentacji medycznej oraz zdjęcia ułatwiające innym rozpoznanie zwierzęcia, gdyby doszło do rozdzielenia. Ready.gov dodaje zdjęcie Ciebie razem ze zwierzęciem, które pomaga potwierdzić, że to Twój pupil, oraz elementy zestawu dopasowane do potrzeb medycznych zwierzęcia. Nie udzielamy tu porad medycznych, więc zapytaj weterynarza, co to oznacza w przypadku Twojego zwierzaka.",
+     "Ready.gov sugeruje też włożyć do zestawu ulubioną zabawkę, smakołyki lub posłanie, by zmniejszyć stres zwierzęcia."
+    ]
+   },
+   {
+    "h": "Oznakuj zwierzę i przygotuj sprzęt do transportu",
+    "p": [
+     "Polski poradnik zaleca zaczipowanie zwierzęcia i zarejestrowanie go w ogólnodostępnej bazie oraz umieszczenie danych kontaktowych właściciela przy obroży lub szelkach. Wymienia też sprzęt do transportu: kaganiec, obrożę, szelki, smycz oraz transporter lub klatkę.",
+     "Ready.gov również radzi zadbać o zaczipowanie zwierzęcia, utrzymywać aktualny adres i numer telefonu oraz podać kontakt awaryjny poza Twoją najbliższą okolicą."
+    ]
+   },
+   {
+    "h": "Zaplanuj ewakuację i pozostanie w domu",
+    "p": [
+     "Ready.gov zwraca uwagę, że wiele publicznych schronień i hoteli nie przyjmuje zwierząt, dlatego radzi wcześniej wiedzieć, dokąd je zabrać. FDA sugeruje listę hoteli lub moteli przyjmujących zwierzęta albo znajomego czy krewnego, który pozwoli przyjechać ze zwierzętami. Ready.gov zaleca też ustalić z sąsiadami, znajomymi lub rodziną, kto zaopiekuje się zwierzętami lub je ewakuuje, jeśli Ty nie będziesz mógł. Możesz dopisać to do rodzinnego planu komunikacji (osobny poradnik).",
+     "Według polskiego poradnika za ewakuację zwierząt odpowiada ich właściciel, a koordynację prowadzi lokalne centrum zarządzania kryzysowego. Jak to wygląda w Twojej okolicy, zapytaj w urzędzie gminy. Poradnik zaleca przygotować zwierzęta do transportu natychmiast po ogłoszeniu przez służby nakazu ewakuacji, a jeśli ewakuacja nie jest możliwa – poinformować służby ratownicze o pozostawionych zwierzętach. Jeśli musisz zostawić zwierzęta w domu, FDA sugeruje umieścić na drzwiach naklejkę informującą ratowników, że w środku są zwierzęta.",
+     "Jeśli masz zwierzęta gospodarskie, poradnik zaleca zapas paszy i wody na 14 dni oraz sprawdzenie, czy budynki gospodarskie i ogrodzenia są odporne na warunki atmosferyczne."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Na ile dni przygotować karmę i wodę dla zwierzaka?",
+    "a": "Polski Poradnik bezpieczeństwa wskazuje zapas na kilka dni. FDA radzi przy ewakuacji zabrać zapas na co najmniej tydzień. Niemiecki BBK proponuje, by gospodarstwa domowe dążyły do 10 dni samodzielności, przy czym już 3 dni bardzo pomagają, i prosi, by w tym planowaniu pamiętać o zwierzętach. Wybierz margines, który jest realny w Twoim domu i przy Twoich możliwościach przechowywania."
+   },
+   {
+    "q": "Czy warto zaczipować zwierzę?",
+    "a": "Polski Poradnik bezpieczeństwa zaleca zaczipowanie i zarejestrowanie zwierzęcia w ogólnodostępnej bazie oraz umieszczenie danych kontaktowych właściciela przy obroży lub szelkach. Ready.gov także radzi zaczipować zwierzę i dbać o aktualność danych kontaktowych."
+   },
+   {
+    "q": "Co zrobić, gdy nie mogę zabrać zwierzęcia podczas ewakuacji?",
+    "a": "Polski poradnik mówi, by poinformować służby ratownicze o pozostawionych zwierzętach, a FDA sugeruje naklejkę informacyjną na drzwiach. Stosuj się do poleceń służb i wcześniej zapytaj urząd gminy o lokalne rozwiązania."
+   }
+  ]
+ }
+}
