@@ -1,0 +1,112 @@
+{
+ "slug": "how-to-store-emergency-water",
+ "tool": "water",
+ "sources": [
+  {
+   "title": "Ready.gov – Water",
+   "url": "https://www.ready.gov/water"
+  },
+  {
+   "title": "CDC – How to Create an Emergency Water Supply",
+   "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+  },
+  {
+   "title": "BBK – Vorsorgen für Krisen und Katastrophen",
+   "url": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf?__blob=publicationFile&v=44"
+  },
+  {
+   "title": "GazetaPrawna – RCB / MSWiA guidance on supplies and the evacuation backpack",
+   "url": "https://www.gazetaprawna.pl/urzad/sluzba-cywilna/artykuly/11316129,plecak-ewakuacyjny-moze-zdecydowac-o-pierwszych-godzinach-kryzysu-rcb.html"
+  }
+ ],
+ "en": {
+  "slug": "how-to-store-emergency-water",
+  "title": "How to store emergency water and how long does it keep?",
+  "description": "Practical guide to storing emergency water: which containers to use, how to clean them, where to keep them, how to label them and when to replace the water.",
+  "summary": "Keep store-bought water sealed in its original container in a cool, dark place and follow the date on the label. Ready.gov and the CDC say water you fill into containers yourself should be replaced every six months.",
+  "sections": [
+   {
+    "h": "Choose and prepare the right containers",
+    "p": [
+     "The simplest option, according to Ready.gov, is to buy commercially bottled water and keep it in its sealed original container in a cool, dark place. The CDC adds that you should observe the expiration date on store-bought water.",
+     "If you fill your own containers, Ready.gov and the CDC say to use food-grade water storage containers. Ready.gov says to clean them thoroughly with dishwashing soap first and then sanitise them with a solution of one teaspoon of non-scented liquid household chlorine bleach to a quart of water (a quart is 4 cups, a little under a litre). The CDC's instructions say to wash and rinse the container completely before sanitising.",
+     "Do not stop at the bleach step. In the CDC's instructions the solution stays in the closed container for at least 30 seconds, touching all inner surfaces. Then you pour it out and either let the empty container air-dry or rinse it with clean, safe water before filling, so no bleach residue is left. The CDC says not to use containers that previously held toxic chemicals such as bleach or pesticides."
+    ]
+   },
+   {
+    "h": "Where to keep it and how long it lasts",
+    "p": [
+     "For water you store from your home, the CDC advises a cool place of 50–70°F (about 10–21°C), away from direct sunlight and away from toxic substances such as gasoline or pesticides. It also suggests labelling each container as \"drinking water\" and writing the storage date on it.",
+     "Ready.gov and the CDC both say that water you fill yourself should be replaced every six months. For sealed bottles from a shop, go by the expiration date on the label, as the CDC advises, and keep them cool and out of the sun."
+    ]
+   },
+   {
+    "h": "A simple rotation routine",
+    "p": [
+     "Put a reminder in your calendar every six months to check home-filled containers and swap them for fresh water. Use the oldest bottles first and put the replacements at the back.",
+     "On quantity, the BBK (Germany) ideally recommends 2 litres per person per day, aiming for 10 days, though it notes that even a 3-day supply helps a lot. Polish government guidance, as reported by the press, speaks of at least 3 litres per person per day at home. See our guide on how much water you need for 72 hours for the maths.",
+     "If your stored water runs low, Ready.gov's water page has a separate section on water treatment."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does unopened bottled water expire?",
+    "a": "The CDC says to observe the expiration date on store-bought water. Ready.gov says to keep it sealed in its original container in a cool, dark place. Check the label when you do your twice-yearly review."
+   },
+   {
+    "q": "Can I store tap water myself?",
+    "a": "Yes, in clean, food-grade containers. Wash and rinse them, sanitise with the bleach solution, then pour it out and air-dry or rinse the container with clean water before filling. The CDC and Ready.gov say to replace water you fill yourself every six months. Label each container with the fill date."
+   },
+   {
+    "q": "Where is the best place to keep water at home?",
+    "a": "The CDC suggests a cool spot, 50–70°F (about 10–21°C), out of direct sunlight and away from fuels and pesticides."
+   }
+  ]
+ },
+ "pl": {
+  "slug": "jak-przechowywac-wode-na-awarie-i-jak-dlugo-wytrzyma",
+  "title": "Jak przechowywać zapas wody na awarię i jak długo wytrzyma?",
+  "description": "Jak przechowywać zapas wody na kryzys: jakie pojemniki wybrać, jak je umyć, gdzie trzymać, jak oznaczać i kiedy wymieniać wodę. Spokojny, praktyczny poradnik.",
+  "summary": "Wodę ze sklepu trzymaj zamkniętą w oryginalnym opakowaniu, w chłodnym i ciemnym miejscu, i kieruj się datą na etykiecie. Ready.gov i amerykańskie CDC zalecają wymieniać co sześć miesięcy wodę, którą sam nalałeś do pojemników.",
+  "sections": [
+   {
+    "h": "Wybierz i przygotuj odpowiednie pojemniki",
+    "p": [
+     "Według Ready.gov najprościej kupić wodę butelkowaną i przechowywać ją w szczelnym, oryginalnym opakowaniu w chłodnym, ciemnym miejscu. CDC dodaje, że w przypadku wody ze sklepu trzeba przestrzegać terminu ważności.",
+     "Jeśli napełniasz pojemniki sam, Ready.gov i CDC zalecają pojemniki do przechowywania wody z atestem spożywczym. Ready.gov radzi najpierw dokładnie umyć je płynem do naczyń, a potem odkazić roztworem: łyżeczka bezzapachowego płynnego wybielacza domowego na kwartę wody (kwarta to 4 szklanki, nieco poniżej litra). Według instrukcji CDC pojemnik przed odkażaniem należy umyć i dokładnie spłukać.",
+     "Nie poprzestawaj na wybielaczu. Według instrukcji CDC roztwór zostaje w zamkniętym pojemniku co najmniej 30 sekund, tak by zetknął się ze wszystkimi wewnętrznymi powierzchniami. Następnie wylej go i pozwól pustemu pojemnikowi wyschnąć albo przepłucz go czystą, bezpieczną wodą przed napełnieniem, żeby nie zostały resztki wybielacza. CDC ostrzega, by nie używać pojemników, w których wcześniej były substancje toksyczne, np. wybielacz lub pestycydy."
+    ]
+   },
+   {
+    "h": "Gdzie trzymać wodę i jak długo się utrzyma",
+    "p": [
+     "W przypadku wody przechowywanej z domowego źródła CDC radzi chłodne miejsce o temperaturze 50–70°F (ok. 10–21°C), z dala od bezpośredniego słońca oraz od substancji toksycznych, takich jak benzyna czy pestycydy. Zaleca też opisać pojemnik jako „drinking water” (woda pitna) i dopisać datę napełnienia.",
+     "Ready.gov i CDC zgodnie podają, że wodę, którą sam napełniasz, należy wymieniać co sześć miesięcy. Przy zamkniętych butelkach ze sklepu kieruj się terminem ważności na etykiecie, jak radzi CDC, i trzymaj je w chłodzie, z dala od słońca."
+    ]
+   },
+   {
+    "h": "Prosta rutyna wymiany",
+    "p": [
+     "Ustaw w kalendarzu przypomnienie co sześć miesięcy, by sprawdzić pojemniki napełnione w domu i wymienić wodę na świeżą. Najpierw zużywaj najstarsze butelki, a nowe odkładaj na koniec.",
+     "Co do ilości: niemiecki BBK idealnie zaleca 2 litry na osobę na dobę, z celem 10 dni, zaznaczając, że pomaga już zapas na 3 dni. Polskie wytyczne rządowe, według doniesień prasowych, mówią o co najmniej 3 litrach na osobę na dobę w domu. Wyliczenia znajdziesz w poradniku o tym, ile wody potrzeba na 72 godziny.",
+     "Gdy zapas się kończy, strona Ready.gov ma osobną część o uzdatnianiu wody."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Czy nieotwarta woda butelkowana się przeterminowuje?",
+    "a": "CDC zaleca przestrzegać terminu ważności wody ze sklepu. Ready.gov radzi trzymać ją zamkniętą w oryginalnym opakowaniu, w chłodnym i ciemnym miejscu. Datę sprawdzaj przy przeglądzie zapasów dwa razy w roku."
+   },
+   {
+    "q": "Czy mogę sam zrobić zapas wody z kranu?",
+    "a": "Tak, w czystych pojemnikach z atestem spożywczym. Umyj i dokładnie spłucz pojemnik, odkaź go roztworem wybielacza, a potem wylej roztwór i pozwól pojemnikowi wyschnąć albo przepłucz go czystą wodą przed napełnieniem. CDC i Ready.gov zalecają wymieniać wodę napełnianą samodzielnie co sześć miesięcy. Każdy pojemnik oznacz datą napełnienia."
+   },
+   {
+    "q": "Gdzie w domu najlepiej trzymać wodę?",
+    "a": "CDC sugeruje chłodne miejsce, 50–70°F (ok. 10–21°C), bez bezpośredniego słońca i z dala od paliw oraz pestycydów."
+   }
+  ]
+ }
+}
