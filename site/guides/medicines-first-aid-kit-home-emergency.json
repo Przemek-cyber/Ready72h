@@ -1,0 +1,114 @@
+{
+ "slug": "medicines-first-aid-kit-home-emergency",
+ "tool": null,
+ "sources": [
+  {
+   "title": "BBK – Im Notfall schnell einsatzbereit: Die Hausapotheke",
+   "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/So-koennen-Sie-sich-vorbereiten/Hausapotheke/hausapotheke_node.html"
+  },
+  {
+   "title": "MSB – Om krisen eller kriget kommer",
+   "url": "https://rib.msb.se/filer/pdf/30828.pdf"
+  },
+  {
+   "title": "Ready.gov – Build A Kit",
+   "url": "https://www.ready.gov/kit"
+  },
+  {
+   "title": "gov.pl (KW PSP Poznań) – Plecak ewakuacyjny / bezpieczeństwa",
+   "url": "https://www.gov.pl/web/kwpsp-poznan/plecak-ewakuacyjny--bezpieczenstwa"
+  }
+ ],
+ "en": {
+  "slug": "medicines-first-aid-kit-home-emergency",
+  "title": "What medicines and first aid supplies should you keep at home?",
+  "description": "What BBK, MSB, Ready.gov and Polish gov.pl guidance say about a home first aid kit: personal medicines, basic supplies, and how to store and check them.",
+  "summary": "Start with the personal medicines each person already takes, add basic dressings and a few common supplies, and keep everything locked away from children, in a dry room, with expiry dates checked. Ask your doctor or pharmacist how much extra supply is realistic for you.",
+  "sections": [
+   {
+    "h": "What goes into a home medicine and first aid kit",
+    "p": [
+     "Germany's BBK says to build your home pharmacy around your personal needs. It explains that the kit matters when you cannot leave home or when medical care is interrupted, and that a few medicines and dressings on hand help with injuries or minor illness. BBK also advises topping up important medicines and dressings before they run out.",
+     "A Polish gov.pl page from the Poznań fire service (PSP), which links to the RCB safety guide, lists a first aid kit with painkillers, anti-diarrhoea remedies and electrolytes. It adds dressings, bandages, plasters, a thermometer and tweezers, and says to adapt the contents to each household member's needs, for example prescription medicines.",
+     "Over-the-counter products suit some people and not others, for example young children or people with chronic conditions. Ask a pharmacist or doctor what is right for your household and follow the leaflet. This guide does not give doses."
+    ]
+   },
+   {
+    "h": "Regular medicines: how much to have and what to write down",
+    "p": [
+     "Prescription medicines are the item most likely to cause trouble. Ready.gov notes that about half of Americans take a prescription medicine every day, and that in an emergency it can be hard to refill a prescription or find an open pharmacy.",
+     "Official advice on quantity differs. Sweden's MSB says that if you use prescription medicines or supplies such as diabetes consumables, it is good to have enough at home for one month. Talk to your doctor or pharmacist about what extra supply is realistic and allowed for you.",
+     "Keep a written list of each person's medicines. Ready.gov suggests including the diagnosis, dose, frequency, allergies and any medical supplies needed. It also suggests having a cooler and ice packs ready for medicines that need chilling, and spare glasses or contact lens solution. For older adults and people with disabilities, see our separate go-bag guide."
+    ]
+   },
+   {
+    "h": "Storing and checking your kit",
+    "p": [
+     "BBK advises keeping the kit in a lockable cupboard or compartment that children cannot reach (hang it high or lock it). It also advises choosing a dry room that is not heavily heated.",
+     "BBK says to check the kit from time to time, because medicines past their expiry date can lose effect and even become dangerous. Ready.gov advises rotating medicines so they stay within their expiry dates, which is easiest if you use older packs first and replace them.",
+     "Finally, MSB encourages everyone to learn first aid, because that knowledge can save lives. A basic course is worth doing alongside the kit. For what else to pack, see our guides on the 72-hour kit and on preparing with children."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How many days of regular medicines should I keep at home?",
+    "a": "Agencies differ. MSB suggests enough for one month for prescription medicines and supplies such as diabetes consumables. Ask your doctor or pharmacist what extra supply you can get."
+   },
+   {
+    "q": "Where should I store a home first aid kit?",
+    "a": "BBK advises a dry room that is not heavily heated, in a lockable cupboard or compartment that children cannot reach."
+   },
+   {
+    "q": "How often should I check my medicines?",
+    "a": "BBK says to check the kit from time to time, as expired medicines can lose effect or become dangerous. Ready.gov advises rotating medicines to account for expiry dates. Replace anything out of date."
+   }
+  ]
+ },
+ "pl": {
+  "slug": "leki-i-apteczka-na-wypadek-kryzysu",
+  "title": "Jakie leki i apteczkę trzymać w domu na wypadek kryzysu?",
+  "description": "Co zalecają BBK, MSB, Ready.gov i polski portal gov.pl: leki przyjmowane na stałe, podstawowa apteczka oraz jak przechowywać i sprawdzać leki w domu.",
+  "summary": "Zacznij od leków, które każdy domownik już przyjmuje, dodaj podstawowe opatrunki i kilka popularnych środków, a całość trzymaj w zamknięciu, poza zasięgiem dzieci, w suchym pomieszczeniu i sprawdzaj terminy ważności. Zapytaj lekarza lub farmaceutę, jaki dodatkowy zapas jest dla Ciebie realny.",
+  "sections": [
+   {
+    "h": "Co powinno być w domowej apteczce",
+    "p": [
+     "Niemiecki BBK radzi skompletować domową apteczkę według własnych potrzeb. Wyjaśnia, że jest ważna, gdy nie można opuścić domu lub opieka medyczna jest przerwana, a kilka leków i opatrunków pod ręką pomaga przy urazach i lżejszych chorobach. BBK radzi też uzupełniać ważne leki i opatrunki, zanim się skończą.",
+     "Polska strona gov.pl komendy PSP w Poznaniu, odsyłająca do poradnika bezpieczeństwa RCB, wymienia apteczkę z lekami przeciwbólowymi, środkami przeciwbiegunkowymi i elektrolitami. Dodaje opatrunki, bandaże, plastry, termometr i pęsetę oraz radzi dostosować zawartość do potrzeb każdego domownika, np. leków na receptę.",
+     "Preparaty bez recepty nie są dobre dla każdego, na przykład dla małych dzieci czy osób z chorobami przewlekłymi. Zapytaj farmaceutę lub lekarza, co jest odpowiednie dla Twojego domu, i stosuj się do ulotki. W tym poradniku nie podajemy dawek."
+    ]
+   },
+   {
+    "h": "Leki na stałe: jaki zapas i co spisać",
+    "p": [
+     "Leki na receptę to element, który najłatwiej sprawia kłopot. Ready.gov zauważa, że mniej więcej połowa Amerykanów codziennie przyjmuje lek na receptę, a w sytuacji kryzysowej trudno może być wykupić receptę lub znaleźć otwartą aptekę.",
+     "Oficjalne zalecenia co do ilości są różne. Szwedzki MSB radzi, by osoby przyjmujące leki na receptę lub używające materiałów, np. do leczenia cukrzycy, miały w domu zapas na miesiąc. Porozmawiaj z lekarzem lub farmaceutą o tym, jaki dodatkowy zapas jest dla Ciebie realny i możliwy do uzyskania.",
+     "Spisz leki każdej osoby. Ready.gov radzi zapisać diagnozę, dawkę, częstotliwość przyjmowania, alergie i potrzebne materiały medyczne. Dodaje też, by mieć pod ręką lodówkę turystyczną i wkłady chłodzące do leków, które trzeba schładzać, oraz zapasowe okulary lub płyn do soczewek. Osoby starsze i z niepełnosprawnościami odsyłamy do osobnego poradnika o plecaku awaryjnym."
+    ]
+   },
+   {
+    "h": "Przechowywanie i kontrola apteczki",
+    "p": [
+     "BBK zaleca trzymanie apteczki w zamykanej szafce lub przegrodzie niedostępnej dla dzieci (wysoko zawieszonej lub zamkniętej na klucz). Radzi też wybrać suche pomieszczenie, które nie jest mocno ogrzewane.",
+     "BBK mówi, by od czasu do czasu sprawdzić apteczkę, bo leki po terminie ważności mogą stracić działanie, a nawet stać się niebezpieczne. Ready.gov zaleca rotację leków, aby mieściły się w terminach ważności. Najłatwiej zużywać starsze opakowania w pierwszej kolejności i uzupełniać zapas.",
+     "MSB zachęca też, by każdy nauczył się udzielać pierwszej pomocy, bo ta wiedza może ratować życie. Warto zrobić podstawowy kurs obok skompletowania apteczki. Co jeszcze spakować, znajdziesz w poradnikach o zestawie na 72 godziny i o przygotowaniu z dziećmi."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Na ile dni mieć w domu leki przyjmowane na stałe?",
+    "a": "Zalecenia są różne. MSB radzi zapas na miesiąc dla leków na receptę i materiałów np. do leczenia cukrzycy. Zapytaj lekarza lub farmaceutę, jaki dodatkowy zapas możesz uzyskać."
+   },
+   {
+    "q": "Gdzie przechowywać domową apteczkę?",
+    "a": "BBK radzi suche pomieszczenie, które nie jest mocno ogrzewane, w zamykanej szafce lub przegrodzie poza zasięgiem dzieci."
+   },
+   {
+    "q": "Jak często sprawdzać leki w apteczce?",
+    "a": "BBK radzi sprawdzać apteczkę od czasu do czasu, bo przeterminowane leki mogą stracić działanie lub stać się niebezpieczne. Ready.gov zaleca rotację leków ze względu na terminy ważności. Przeterminowane produkty wymień."
+   }
+  ]
+ }
+}
