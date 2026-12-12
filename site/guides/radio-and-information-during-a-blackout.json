@@ -1,0 +1,108 @@
+{
+ "slug": "radio-and-information-during-a-blackout",
+ "tool": null,
+ "sources": [
+  {
+   "title": "BBK (Germany) – In der Krise informiert sein",
+   "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/In-der-Krise-informiert-sein/in-der-krise-informiert-sein_node.html"
+  },
+  {
+   "title": "MSB (Sweden) – Lättläst: Kommunikation i kris",
+   "url": "https://www.msb.se/sv/om-msb/lattlast/forbered-ditt-hem-for-kris-eller-krig/lattlast-svenska-hemberedskap/lattlast-tillgang-till-kommunikation-och-information-vid-kris/"
+  },
+  {
+   "title": "British Red Cross – Power cuts: prepare for and stay safe during an outage",
+   "url": "https://www.redcross.org.uk/get-help/prepare-for-emergencies/power-cut"
+  },
+  {
+   "title": "Cyberdefence24 – Rząd zaleca: włącz radio w razie wojny lub kryzysu (on Poland's Poradnik bezpieczeństwa)",
+   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/rzad-zaleca-wlacz-radio-w-razie-wojny-lub-kryzysu-pulapka-cichych-pasm-o-ktorej-malo-sie-mowi"
+  }
+ ],
+ "en": {
+  "slug": "radio-and-information-during-a-blackout",
+  "title": "How do you stay informed during a blackout? Radio basics",
+  "description": "When mobile networks and internet go down, a battery or wind-up radio can still bring official news. What to have, how to prepare it, and what to listen for.",
+  "summary": "Keep a battery-powered or wind-up radio at home and know in advance which stations carry official information. Germany's BBK, Sweden's MSB and the Red Cross all point out that radio keeps working when phone networks and the internet do not.",
+  "sections": [
+   {
+    "h": "Why a radio, and not just your phone",
+    "p": [
+     "Germany's BBK explains that when the mobile network and internet stop working, warning apps and phone alerts can fail too. Radio stations can still be received. In a power cut, car radios, wind-up radios and battery-powered radios work because they do not need a wall socket.",
+     "The British Red Cross gives the same advice: if mobile or broadband services are affected, use a battery-powered or wind-up radio for news and emergency information. In Poland, the government's Poradnik bezpieczeństwa lists a battery or wind-up radio among recommended equipment. As reported by Cyberdefence24, it says to switch on the radio after hearing an alarm signal and follow the messages, naming Polish Radio and TVP as reliable sources. Think of the radio as a backup to Alert RCB and other phone alerts, not a replacement."
+    ]
+   },
+   {
+    "h": "Which radio and how to prepare it",
+    "p": [
+     "Sweden's MSB lists several options for listening during a power cut or when your phone stops working: a battery radio, a solar-charged radio, a wind-up radio, or the radio in your car. The BBK also suggests a charged power bank for your phone. The British Red Cross includes spare batteries and a paper list of contact numbers in an at-home kit.",
+     "Check what your radio can actually receive. The BBK notes that digital DAB+ is planned to replace analogue FM in Germany between 2031 and 2037, and that new radios with a wake-up mode that switches on automatically for warnings were expected from the end of 2025. Cyberdefence24 points out that the Polish guide gives no frequencies, and that not every radio band is used by Polish broadcasters. So make sure your radio receives the type of broadcast your local public stations use. Try it once while the power is on, so you are not learning it in the dark."
+    ]
+   },
+   {
+    "h": "Know where to listen before the lights go out",
+    "p": [
+     "Sweden is a clear example. MSB says Sveriges Radio P4 is the channel that can send important information even during a power cut, and that you can find your local P4 channel on Teracom's website. Look up the equivalent for your country in advance: the public broadcaster or local station that officials name as their source.",
+     "When you listen, stick to official channels. Swedish authorities' guidance also asks people not to spread rumours or unconfirmed information. Keep your phone's battery for essential use and check it only occasionally, as the Red Cross suggests relying on the radio when networks are affected."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is a smartphone enough to stay informed in a blackout?",
+    "a": "Not on its own. The BBK warns that warning apps and phone alerts can fail when the mobile network and internet are down. A battery-powered, wind-up or car radio is a backup that still works."
+   },
+   {
+    "q": "Do I need a wind-up radio, or are batteries enough?",
+    "a": "Official guidance names both. The BBK and the British Red Cross both mention battery-powered or wind-up radios, and MSB also lists solar and car radios. Whichever you choose, keep suitable spare batteries if the radio uses them."
+   },
+   {
+    "q": "What will I hear on the radio?",
+    "a": "Sweden's MSB says P4 can broadcast things like what is happening in society, local weather, where to get water and where to go for help or evacuation. Other countries' public broadcasters have their own arrangements, so check yours."
+   }
+  ]
+ },
+ "pl": {
+  "slug": "radio-i-informacje-podczas-blackoutu",
+  "title": "Jak być na bieżąco podczas blackoutu? Radio i informacje",
+  "description": "Gdy padnie sieć komórkowa i internet, radio na baterie lub korbkę nadal może przekazać oficjalne komunikaty. Co mieć, jak je przygotować i czego słuchać.",
+  "summary": "Miej w domu radio na baterie lub na korbkę i z góry sprawdź, które stacje nadają oficjalne informacje. Niemieckie BBK, szwedzkie MSB i Czerwony Krzyż zwracają uwagę, że radio działa, gdy telefony i internet nie działają.",
+  "sections": [
+   {
+    "h": "Dlaczego radio, a nie tylko telefon",
+    "p": [
+     "Niemiecki urząd BBK wyjaśnia, że gdy przestają działać sieć komórkowa i internet, mogą zawieść także aplikacje ostrzegawcze i alerty w telefonie. Stacje radiowe nadal da się odbierać. Podczas braku prądu działają radia samochodowe, radia na korbkę i radia na baterie, bo nie potrzebują gniazdka.",
+     "Brytyjski Czerwony Krzyż radzi tak samo: gdy sieci komórkowe lub internet są zakłócone, korzystaj z radia na baterie lub na korbkę. W Polsce rządowy Poradnik bezpieczeństwa wymienia radio na baterie lub korbkę wśród zalecanego wyposażenia. Jak podaje Cyberdefence24, po usłyszeniu sygnału alarmowego należy włączyć radio i stosować się do komunikatów, a jako wiarygodne źródła poradnik wskazuje Polskie Radio i TVP. Traktuj radio jako uzupełnienie Alertu RCB i innych powiadomień w telefonie, a nie ich zamiennik."
+    ]
+   },
+   {
+    "h": "Jakie radio i jak je przygotować",
+    "p": [
+     "Szwedzkie MSB wymienia kilka rozwiązań na czas braku prądu lub gdy telefon przestaje działać: radio na baterie, radio ładowane słonecznie, radio na korbkę lub radio w samochodzie. BBK wskazuje też naładowany powerbank do telefonu. Brytyjski Czerwony Krzyż zalicza do domowego zestawu zapasowe baterie i papierową listę numerów kontaktowych.",
+     "Sprawdź, co Twoje radio faktycznie odbiera. BBK informuje, że w Niemczech cyfrowe DAB+ ma zastąpić analogowe UKW w latach 2031–2037, a nowe radia z trybem „wybudzania”, włączające się automatycznie po ostrzeżeniu, miały pojawić się od końca 2025 roku. Cyberdefence24 zwraca uwagę, że polski poradnik nie podaje żadnych częstotliwości i że nie na każdym paśmie radiowym nadają polscy nadawcy. Upewnij się więc, że Twoje radio odbiera ten rodzaj transmisji, którego używają lokalne stacje publiczne. Wypróbuj je raz, gdy prąd jeszcze jest, żeby nie uczyć się obsługi po ciemku."
+    ]
+   },
+   {
+    "h": "Wiedz, gdzie słuchać, zanim zgaśnie światło",
+    "p": [
+     "Dobry przykład to Szwecja. MSB podaje, że Sveriges Radio P4 może nadawać ważne informacje także podczas braku prądu, a swoją lokalną stację P4 można znaleźć na stronie Teracom. Sprawdź z wyprzedzeniem odpowiednik w swoim kraju: stację publiczną lub lokalną, którą władze wskazują jako swoje źródło.",
+     "Podczas słuchania trzymaj się oficjalnych kanałów. Wytyczne szwedzkich władz proszą też, by nie rozpowszechniać plotek ani niepotwierdzonych informacji. Oszczędzaj baterię telefonu na najważniejsze sprawy i zaglądaj do niego tylko od czasu do czasu; Czerwony Krzyż radzi opierać się na radiu, gdy sieci są zakłócone."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Czy sam smartfon wystarczy, żeby być na bieżąco podczas blackoutu?",
+    "a": "Nie. BBK ostrzega, że aplikacje ostrzegawcze i alerty w telefonie mogą nie działać, gdy padnie sieć komórkowa i internet. Radio na baterie, na korbkę lub samochodowe to zapasowe źródło, które nadal działa."
+   },
+   {
+    "q": "Czy potrzebuję radia na korbkę, czy wystarczą baterie?",
+    "a": "Oficjalne wskazówki wymieniają oba rozwiązania. BBK i brytyjski Czerwony Krzyż piszą o radiu na baterie lub na korbkę, a MSB dodaje radio słoneczne i samochodowe. Niezależnie od wyboru trzymaj zapas pasujących baterii, jeśli radio ich używa."
+   },
+   {
+    "q": "Co usłyszę w radiu?",
+    "a": "Szwedzkie MSB podaje, że P4 może nadawać m.in. informacje o sytuacji w kraju, pogodzie w Twojej okolicy, miejscach poboru wody oraz o tym, dokąd udać się po pomoc lub w razie ewakuacji. Publiczni nadawcy w innych krajach mają własne zasady, więc sprawdź swoje."
+   }
+  ]
+ }
+}
