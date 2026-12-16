@@ -1,0 +1,124 @@
+{
+ "slug": "emergency-lighting-home-alternatives-to-candles",
+ "tool": null,
+ "sources": [
+  {
+   "title": "Ready.gov – Power Outages",
+   "url": "https://www.ready.gov/power-outages"
+  },
+  {
+   "title": "American Red Cross – Home Fire Preparedness Checklist",
+   "url": "https://www.redcross.org/content/dam/redcross/get-help/pdfs/home-fire/EN_Home-Fire-Safety-Checklist.pdf"
+  },
+  {
+   "title": "Ready.gov – Home Fires",
+   "url": "https://www.ready.gov/home-fires"
+  },
+  {
+   "title": "Gemeinde Aschheim – Stromausfall Vorsorge (summarises BBK guidance 'Vorsorgen für den Stromausfall')",
+   "url": "https://www.aschheim.de/rathaus-buergerservice/buergerservice/stromausfall-vorsorge"
+  }
+ ],
+ "en": {
+  "slug": "emergency-lighting-home-alternatives-to-candles",
+  "title": "Emergency lighting at home: safe alternatives to candles",
+  "description": "Which flame-free lights to keep for a blackout, how to power them, and how to use candles more safely if you must – based on Ready.gov, Red Cross and BBK advice.",
+  "summary": "Make battery-powered or other flame-free lights your first choice in a blackout, with a flashlight for every household member. The Red Cross advises avoiding candles because of the fire risk, and if you must use one, it says to take extreme caution.",
+  "sections": [
+   {
+    "h": "What the official advice says",
+    "p": [
+     "Ready.gov's power outage page says to have flashlights for every household member. The American Red Cross home fire checklist says to avoid candles because of the fire risk and to use battery-powered lights and flashlights instead.",
+     "Germany's BBK lists several alternative light sources: battery, solar or crank flashlights, LED lamps, and camping or outdoor lamps. It also lists candles with matches or lighters, but warns of fire danger. It suggests keeping spare bulbs or several devices in case one fails.",
+     "So the advice is not word-for-word identical. A calm reading is to rely on flame-free light first and treat candles as a last resort."
+    ]
+   },
+   {
+    "h": "Build a simple, flame-free lighting set",
+    "p": [
+     "Start with a flashlight for each person, as Ready.gov suggests, and add lamps such as LED or camping lamps, which the BBK lists. Having more than one device helps if one fails, as the BBK notes.",
+     "Plan the power too. Ready.gov recommends planning for batteries and other alternative power sources, such as a portable charger or power bank. The BBK also mentions solar and crank-powered lights as options that do not depend on batteries.",
+     "Store everything together in one place you can reach in the dark. This is advice from local authorities that follow the BBK's guidance."
+    ]
+   },
+   {
+    "h": "If you must use a candle",
+    "p": [
+     "The Red Cross says that if you must use a candle, you should use extreme caution and never leave it unattended. Ready.gov's home fire guidance says to keep candles at least 12 inches away from flammable materials or consider flameless candles, and never to leave burning candles unattended.",
+     "The BBK-based guidance also points to the fire risk. It recommends fireproof containers, such as candle lanterns (Windlichter), where possible, and says to air the room regularly while candles burn so the oxygen is renewed."
+    ]
+   },
+   {
+    "h": "Carbon monoxide and generators",
+    "p": [
+     "Ready.gov says not to use a gas stove or oven to heat your home, because of the risk of carbon monoxide poisoning and fires. If you use a generator, it says to use it only outdoors and away from windows. It also advises installing carbon monoxide detectors with battery backup in central locations on every level of your home."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Are candles forbidden during a blackout?",
+    "a": "No official source I read forbids them outright. The Red Cross advises avoiding candles because of the fire risk. The BBK lists them with a fire warning. If you must use one, the Red Cross says to take extreme caution and never leave it unattended."
+   },
+   {
+    "q": "How many flashlights do we need?",
+    "a": "Ready.gov's guidance is to have flashlights for every household member. It also recommends planning for batteries or other alternative power, such as a power bank."
+   },
+   {
+    "q": "Where should I keep emergency lights?",
+    "a": "Together in one place that you can reach in the dark, according to local guidance based on BBK advice."
+   }
+  ]
+ },
+ "pl": {
+  "slug": "oswietlenie-awaryjne-w-domu-alternatywy-dla-swiec",
+  "title": "Oświetlenie awaryjne w domu: bezpieczne alternatywy dla świec",
+  "description": "Jakie światło bez ognia mieć na czas blackoutu, jak je zasilać i jak ostrożniej używać świec, jeśli musisz – na podstawie zaleceń Ready.gov, Czerwonego Krzyża i BBK.",
+  "summary": "Podczas blackoutu najlepiej sięgać najpierw po światło na baterie lub inne bez otwartego ognia, z latarką dla każdego domownika. Amerykański Czerwony Krzyż radzi unikać świec z powodu ryzyka pożaru, a jeśli trzeba z nich skorzystać – zachować szczególną ostrożność.",
+  "sections": [
+   {
+    "h": "Co mówią oficjalne zalecenia",
+    "p": [
+     "Ready.gov (amerykański urząd ds. gotowości) zaleca na stronie o awariach prądu, by mieć latarki dla każdego domownika. Amerykański Czerwony Krzyż w liście kontrolnej o pożarach domowych radzi unikać świec z powodu ryzyka pożaru i używać zamiast nich lamp na baterie oraz latarek.",
+     "Niemiecki BBK wymienia kilka alternatywnych źródeł światła: latarki na baterie, solarne lub kręcone korbką, lampy LED oraz lampy kempingowe. Na liście są też świece z zapałkami lub zapalniczką, ale BBK ostrzega przed ryzykiem pożaru. Radzi mieć zapasowe żarówki lub kilka urządzeń na wypadek awarii.",
+     "Zalecenia nie są więc identyczne. Rozsądnie jest korzystać najpierw ze światła bez ognia, a świece traktować jako ostateczność."
+    ]
+   },
+   {
+    "h": "Zestaw oświetlenia bez ognia",
+    "p": [
+     "Zacznij od latarki dla każdej osoby, jak sugeruje Ready.gov, i dodaj lampy, np. LED lub kempingowe, które wymienia BBK. Kilka urządzeń pomaga, gdy jedno zawiedzie – zwraca na to uwagę BBK.",
+     "Zaplanuj też zasilanie. Ready.gov zaleca zaplanować baterie i inne alternatywne źródła zasilania, np. przenośną ładowarkę lub powerbank. BBK wymienia także latarki solarne i na korbkę, które nie zależą od baterii.",
+     "Trzymaj wszystko razem w miejscu, do którego trafisz po ciemku. To rada lokalnych urzędów opierających się na wytycznych BBK."
+    ]
+   },
+   {
+    "h": "Jeśli musisz użyć świecy",
+    "p": [
+     "Czerwony Krzyż mówi, że jeśli musisz użyć świecy, zachowaj szczególną ostrożność i nigdy nie zostawiaj jej bez nadzoru. Ready.gov w wytycznych o pożarach domowych zaleca trzymać świece co najmniej 12 cali (ok. 30 cm) od materiałów łatwopalnych lub rozważyć świece bezpłomieniowe, a także nigdy nie zostawiać palących się świec bez nadzoru.",
+     "Wytyczne oparte na BBK również wskazują na zagrożenie pożarowe. Zalecają, jeśli to możliwe, ognioodporne osłony, np. lampiony na świece (Windlichter), oraz regularne wietrzenie pomieszczenia przy palących się świecach, aby odnawiać w nim tlen."
+    ]
+   },
+   {
+    "h": "Tlenek węgla i agregaty",
+    "p": [
+     "Ready.gov przypomina, by nie ogrzewać domu kuchenką gazową ani piekarnikiem, bo grozi to zatruciem tlenkiem węgla i pożarem. Jeśli używasz agregatu, zaleca korzystanie z niego wyłącznie na zewnątrz i z dala od okien. Radzi też zainstalować czujniki tlenku węgla z zasilaniem bateryjnym w centralnych miejscach na każdej kondygnacji domu."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Czy świece są zakazane podczas blackoutu?",
+    "a": "Żadne z przeczytanych oficjalnych źródeł nie zakazuje ich wprost. Czerwony Krzyż radzi unikać świec z powodu ryzyka pożaru, a BBK wymienia je z ostrzeżeniem. Jeśli musisz użyć świecy, Czerwony Krzyż zaleca szczególną ostrożność i nigdy nie zostawiać jej bez nadzoru."
+   },
+   {
+    "q": "Ile latarek potrzebuję?",
+    "a": "Ready.gov zaleca latarki dla każdego domownika. Radzi też zaplanować baterie lub inne alternatywne zasilanie, np. powerbank."
+   },
+   {
+    "q": "Gdzie trzymać oświetlenie awaryjne?",
+    "a": "Razem, w jednym miejscu, do którego trafisz po ciemku – tak radzą lokalne urzędy, opierając się na wytycznych BBK."
+   }
+  ]
+ }
+}
