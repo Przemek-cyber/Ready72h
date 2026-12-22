@@ -1,0 +1,128 @@
+{
+ "slug": "what-to-do-during-flood-warning-at-home",
+ "tool": null,
+ "sources": [
+  {
+   "title": "Ready.gov – Floods",
+   "url": "https://www.ready.gov/floods"
+  },
+  {
+   "title": "RCB (gov.pl) – Jak postępować podczas powodzi?",
+   "url": "https://www.gov.pl/web/rcb/jak-postepowac-podczas-powodzi2"
+  },
+  {
+   "title": "BBK – Gut vorbereitet auf Hochwasser",
+   "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Hochwasser/_documents/hochwasser-vorsorge_dossier1.html"
+  },
+  {
+   "title": "BBK – Empfehlungen bei Hochwasser (flyer)",
+   "url": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Risikomanagement/flyer-hochwasser.pdf?__blob=publicationFile&v=18"
+  }
+ ],
+ "en": {
+  "slug": "what-to-do-during-flood-warning-at-home",
+  "title": "What to do during a flood warning at home",
+  "description": "A calm, practical checklist for a flood warning: follow official alerts, move valuables up, switch off power in at-risk areas, avoid floodwater, be ready to leave.",
+  "summary": "When a flood warning is issued, follow official alerts, move valuables and important papers to upper floors, switch off power in areas water could reach, and be ready to evacuate if told to. Never walk or drive through floodwater.",
+  "sections": [
+   {
+    "h": "First: follow official information and decide where you will be",
+    "p": [
+     "Poland's RCB says that in a flood threat you should keep following the forecasts, messages and hydrological and meteorological warnings issued by the national weather and water institute (IMGW). Germany's BBK suggests following warnings through the NINA warning app, radio or the internet, and checking local flood-level information from the regional authorities.",
+     "Ready.gov's advice for a flood warning is to find safe shelter right away. Depending on the type of flooding, that means evacuating if you are told to, moving to higher ground or a higher floor, or staying where you are. Follow the instruction for your own situation from local authorities.",
+     "One caution from RCB: fake text messages imitating RCB alerts have circulated during floods. RCB says real alerts do not contain links or ask you to click anything. If a message has a link or seems doubtful, don't click it or reply."
+    ]
+   },
+   {
+    "h": "Protect your home and belongings (only while it is safe)",
+    "p": [
+     "RCB's flood guide suggests moving valuables to the upper floors of the building and putting important documents (such as passports, property papers and insurance policies) into waterproof packaging, even plastic bags. It also suggests making digital backups and keeping your phone fully charged. Ready.gov likewise advises storing vital documents in a waterproof container.",
+     "RCB advises teaching family members how to switch off electricity, gas and water, and moving vehicles out of flood-prone places. The BBK recommends switching off power early, at the circuit breakers, for the parts of the building that water could reach. Only do this where it is dry and safe, and ask a professional if you are unsure how.",
+     "RCB and the BBK both mention sandbags and other barriers for doors and windows. Don't put yourself at risk to protect property: belongings can be replaced."
+    ]
+   },
+   {
+    "h": "Stay out of the water and be ready to leave",
+    "p": [
+     "Ready.gov's rule is \"Turn Around, Don't Drown\". It says six inches of moving water can knock you down, and one foot of moving water can sweep a vehicle away. It also says to stay off bridges over fast-moving water. The BBK adds that you should avoid riverbanks and flooded streets and respect barriers.",
+     "The BBK suggests preparing for evacuation by keeping a go-bag ready with important medicines and documents, a change of clothes, a torch and enough water (see our 72-hour kit guide). RCB warns that staying in a flooded area carries serious risks, including infectious disease and loss of power, water and sewage, and that help may not reach you in time if you refuse to evacuate. If you can, RCB suggests sending children and older people to stay safely with family or friends.",
+     "For emergencies, call 112. RCB also reminds people to report situations that could affect safety."
+    ]
+   },
+   {
+    "h": "After the water: contamination and returning home",
+    "p": [
+     "RCB warns that floodwater can contain dangerous chemicals and pathogens. It recommends waterproof clothing and rubber boots if contact can't be avoided, and washing hands with soap and water for at least 30 seconds afterward. RCB also advises using only bottled or filtered water for drinking and checking local Sanepid information about tap water. If you develop symptoms such as nausea, vomiting or fever, RCB advises seeing a doctor.",
+     "RCB says not to go home until authorities declare it safe and drinking water supply, sewage and waste removal are restored. Ready.gov adds that you should stay away from floodwater and moving water, and stay out of emergency workers' way."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Should I walk or drive through shallow floodwater?",
+    "a": "No. Ready.gov says not to walk, swim or drive through floodwater, noting that six inches of moving water can knock you down and a foot can sweep a vehicle away. The BBK also advises avoiding flooded streets."
+   },
+   {
+    "q": "Should I switch off the electricity before a flood?",
+    "a": "The BBK recommends switching off power early at the circuit breakers for areas the water could reach, and RCB advises family members to know how to disconnect power, gas and water. Do it only where it is dry and safe, and ask a professional if unsure."
+   },
+   {
+    "q": "When can I go back home after a flood?",
+    "a": "RCB advises waiting until authorities announce it is safe and drinking water, sewage and waste removal are working again."
+   }
+  ]
+ },
+ "pl": {
+  "slug": "co-robic-podczas-ostrzezenia-przed-powodzia-w-domu",
+  "title": "Co robić w domu podczas ostrzeżenia przed powodzią?",
+  "description": "Spokojna, praktyczna lista na czas ostrzeżenia powodziowego: śledź komunikaty, przenieś rzeczy wyżej, wyłącz prąd w zagrożonych miejscach, unikaj wody i bądź gotów do ewakuacji.",
+  "summary": "Gdy pojawia się ostrzeżenie powodziowe, śledź oficjalne komunikaty, przenieś wartościowe rzeczy i dokumenty na wyższe kondygnacje, wyłącz prąd w miejscach, do których może dotrzeć woda, i bądź gotów do ewakuacji. Nie wchodź ani nie wjeżdżaj w wodę powodziową.",
+  "sections": [
+   {
+    "h": "Najpierw: oficjalne informacje i decyzja, gdzie będziesz",
+    "p": [
+     "RCB przypomina, że w sytuacji zagrożenia powodziowego należy na bieżąco śledzić prognozy, komunikaty i ostrzeżenia hydrologiczne i meteorologiczne wydawane przez IMGW. Niemiecki BBK zaleca śledzenie ostrzeżeń przez aplikację NINA, radio lub internet oraz sprawdzanie lokalnych stanów wód.",
+     "Ready.gov radzi przy ostrzeżeniu powodziowym natychmiast znaleźć bezpieczne schronienie. W zależności od rodzaju powodzi oznacza to ewakuację, jeśli otrzymasz takie polecenie, przejście na wyższy teren lub wyższą kondygnację albo pozostanie na miejscu. Stosuj się do wskazań lokalnych służb dla swojej sytuacji.",
+     "Ostrożnie: podczas powodzi krążyły fałszywe SMS-y podszywające się pod Alert RCB. RCB podaje, że prawdziwe alerty nie zawierają linków ani próśb o kliknięcie. Jeśli wiadomość ma link lub budzi wątpliwości, nie klikaj i nie odpowiadaj."
+    ]
+   },
+   {
+    "h": "Zabezpiecz dom i rzeczy (tylko jeśli jest to bezpieczne)",
+    "p": [
+     "Poradnik RCB zaleca przeniesienie wartościowych rzeczy na górne kondygnacje oraz włożenie ważnych dokumentów (np. paszportu, aktów własności, polis) do wodoodpornych opakowań, choćby foliowych torebek. Warto też zrobić cyfrowe kopie i mieć w pełni naładowany telefon. Ready.gov również radzi przechowywać ważne dokumenty w wodoszczelnym pojemniku.",
+     "RCB zaleca nauczyć domowników wyłączania prądu, gazu i wody oraz przestawić pojazdy w miejsca niezagrożone powodzią. BBK zaleca wczesne wyłączenie prądu na bezpiecznikach w tych częściach budynku, do których może dotrzeć woda. Rób to tylko tam, gdzie jest sucho i bezpiecznie, a jeśli nie wiesz jak, poproś fachowca.",
+     "RCB i BBK wspominają też o workach z piaskiem i innych zabezpieczeniach drzwi i okien. Nie narażaj się dla ochrony mienia: rzeczy można odkupić."
+    ]
+   },
+   {
+    "h": "Trzymaj się z dala od wody i bądź gotów do wyjścia",
+    "p": [
+     "Ready.gov podaje zasadę „Turn Around, Don't Drown” (zawróć, nie ryzykuj). Według niego już sześć cali (ok. 15 cm) płynącej wody może przewrócić człowieka, a stopa (ok. 30 cm) płynącej wody może porwać samochód. Należy też unikać mostów nad szybko płynącą wodą. BBK dodaje, by unikać brzegów rzek i zalanych ulic oraz stosować się do zapór i oznakowania.",
+     "BBK zaleca przygotowanie do ewakuacji: spakowany plecak z ważnymi lekami i dokumentami, odzieżą na zmianę, latarką i wystarczającą ilością wody (zob. nasz poradnik o zestawie na 72 godziny). RCB ostrzega, że pozostanie na zalanym terenie to duże ryzyko, w tym choroby zakaźne oraz brak prądu, wody i kanalizacji, a po odmowie ewakuacji pomoc może nie dotrzeć na czas. Jeśli to możliwe, RCB radzi odesłać dzieci i osoby starsze w bezpieczne miejsce, np. do rodziny lub znajomych.",
+     "W nagłej sytuacji dzwoń pod numer 112. RCB przypomina też, by zgłaszać służbom sytuacje, które mogą mieć znaczenie dla bezpieczeństwa."
+    ]
+   },
+   {
+    "h": "Po opadnięciu wody: skażenie i powrót do domu",
+    "p": [
+     "RCB ostrzega, że woda powodziowa może zawierać niebezpieczne chemikalia i patogeny. Zaleca wodoodporną odzież i gumowce, jeśli kontaktu nie da się uniknąć, oraz mycie rąk wodą z mydłem przez co najmniej 30 sekund. Do picia RCB radzi używać wyłącznie wody butelkowanej lub przefiltrowanej i sprawdzać komunikaty Sanepidu o wodzie z kranu. Przy objawach takich jak nudności, wymioty czy gorączka RCB radzi skonsultować się z lekarzem.",
+     "RCB zaleca nie wracać do domu, dopóki władze nie ogłoszą, że jest to bezpieczne, a zaopatrzenie w wodę pitną, kanalizacja i usuwanie odpadów nie zostaną przywrócone. Ready.gov dodaje, by unikać wody powodziowej i płynącej wody oraz nie przeszkadzać służbom ratunkowym."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Czy można przejść lub przejechać przez płytką wodę powodziową?",
+    "a": "Nie. Ready.gov radzi nie chodzić, nie pływać ani nie jeździć przez wodę powodziową: sześć cali płynącej wody może przewrócić człowieka, a stopa wody może porwać samochód. BBK również radzi unikać zalanych ulic."
+   },
+   {
+    "q": "Czy przed powodzią wyłączyć prąd?",
+    "a": "BBK zaleca wczesne wyłączenie prądu na bezpiecznikach w częściach budynku zagrożonych wodą, a RCB radzi, by domownicy umieli odłączać prąd, gaz i wodę. Rób to tylko tam, gdzie jest sucho i bezpiecznie, a w razie wątpliwości poproś fachowca."
+   },
+   {
+    "q": "Kiedy można wrócić do domu po powodzi?",
+    "a": "RCB zaleca poczekać, aż władze ogłoszą, że jest to bezpieczne i zostaną przywrócone woda pitna, kanalizacja i usuwanie odpadów."
+   }
+  ]
+ }
+}
