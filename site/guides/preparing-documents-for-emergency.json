@@ -1,0 +1,112 @@
+{
+ "slug": "preparing-documents-for-emergency",
+ "tool": null,
+ "sources": [
+  {
+   "title": "Ready.gov / FEMA – Safeguard Critical Documents and Valuables",
+   "url": "https://www.ready.gov/sites/default/files/2020-03/fema_safeguard-critical-documents-and-valuables_0.pdf"
+  },
+  {
+   "title": "British Red Cross – Prepare an emergency kit",
+   "url": "https://www.redcross.org.uk/get-help/prepare-for-emergencies/prepare-an-emergency-kit"
+  },
+  {
+   "title": "Poradnik bezpieczeństwa (RCB, gov.pl) – Ewakuacja",
+   "url": "https://www.gov.pl/web/poradnikbezpieczenstwa/ewakuacja"
+  },
+  {
+   "title": "KW PSP Poznań (gov.pl) – Plecak ewakuacyjny / bezpieczeństwa",
+   "url": "https://www.gov.pl/web/kwpsp-poznan/plecak-ewakuacyjny--bezpieczenstwa"
+  }
+ ],
+ "en": {
+  "slug": "preparing-documents-for-emergency",
+  "title": "How do you prepare your documents for an emergency?",
+  "description": "Which documents to copy, how to keep them dry, and how to add a digital backup. Simple steps from Ready.gov, the Red Cross and Poland's RCB and fire service.",
+  "summary": "Make copies of your key documents, keep them in a waterproof bag or container, and add a password-protected digital backup. Keep originals protected, and take only what you really need if you must leave.",
+  "sections": [
+   {
+    "h": "Which documents to copy",
+    "p": [
+     "Ready.gov suggests starting with an inventory of your household documents, contacts and valuables. It explains that financial and medical records and important contact information will be crucial for starting recovery once the immediate danger has passed.",
+     "Poland's fire service (KW PSP Poznań, on gov.pl) lists the following for an evacuation backpack: proof of identity, birth certificates, property deeds, insurance documents and proof-of-income certificates. The British Red Cross also lists copies of prescriptions if you need medication, and a paper copy of important contact numbers, so you can reach people even without a mobile device."
+    ]
+   },
+   {
+    "h": "Paper copies: keep them dry and in more than one place",
+    "p": [
+     "The British Red Cross recommends keeping copies of important documents in a waterproof bag. Its reasoning is practical: electrical devices may not be available, or originals may be destroyed in a flood or fire. It also suggests spare keys for your home and car in case they are lost.",
+     "For documents at home, Ready.gov advises moving them to a higher location and putting them in waterproof containers to avoid water damage, or keeping small items in a flood- and fireproof home safe. For other flood steps, see our guide on what to do during a flood warning.",
+     "Ready.gov's list also covers a fireproof and waterproof box or safe at home as a place for paper copies. Whatever you choose, keep the copies where every adult in the household can find them."
+    ]
+   },
+   {
+    "h": "Digital backup, and what to take if you leave",
+    "p": [
+     "Ready.gov recommends storing electronic copies in a password-protected format on a removable flash drive or external hard drive. Keep the drive in your fireproof and waterproof box or safe. It also mentions a secure cloud-based service as an option.",
+     "Poland's Poradnik bezpieczeństwa (RCB) lists documents, copies on a USB stick and cash in various denominations among the items for an evacuation backpack. It says every household member should have a backpack, including children. The fire service likewise lists a USB stick with digital copies of documents.",
+     "The same guide gives one more safety tip: do not hand your documents to people who offer help or transport. For cash and contacts, see our guides on cash for a blackout and the family communication plan."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do I need paper copies if I have digital scans?",
+    "a": "It is sensible to have both. The British Red Cross suggests copies in a waterproof bag in case electrical devices are not available, and Ready.gov suggests electronic copies in a password-protected format. Paper works without power or a device."
+   },
+   {
+    "q": "Where should I store my digital copies?",
+    "a": "Ready.gov recommends a password-protected removable flash drive or external hard drive kept in a fireproof and waterproof box or safe, or alternatively a secure cloud-based service."
+   },
+   {
+    "q": "Should I take original documents when I evacuate?",
+    "a": "Poland's Poradnik bezpieczeństwa (RCB) lists documents together with copies on a USB stick in the evacuation backpack. Decide in advance which originals you truly need with you, and keep the rest protected. The same guide advises not handing documents to people offering transport."
+   }
+  ]
+ },
+ "pl": {
+  "slug": "dokumenty-na-wypadek-kryzysu",
+  "title": "Jak przygotować dokumenty na wypadek kryzysu? Kopie i ochrona przed wodą",
+  "description": "Które dokumenty skopiować, jak chronić je przed wodą i dodać kopię cyfrową. Proste kroki na podstawie zaleceń RCB, PSP, Ready.gov i Czerwonego Krzyża.",
+  "summary": "Zrób kopie najważniejszych dokumentów, trzymaj je w wodoodpornej torbie lub pojemniku i dodaj kopię cyfrową zabezpieczoną hasłem. Oryginały chroń, a w razie wyjścia z domu zabierz tylko to, czego naprawdę potrzebujesz.",
+  "sections": [
+   {
+    "h": "Które dokumenty skopiować",
+    "p": [
+     "Ready.gov radzi zacząć od spisu dokumentów, kontaktów i cennych rzeczy w domu. Wyjaśnia, że dokumenty finansowe i medyczne oraz ważne dane kontaktowe będą kluczowe, by szybko rozpocząć odbudowę po ustąpieniu bezpośredniego zagrożenia.",
+     "Państwowa Straż Pożarna (KW PSP w Poznaniu, gov.pl) wymienia w plecaku ewakuacyjnym: dowód tożsamości, akty urodzenia, akty własności mieszkania, dokumenty potwierdzające ubezpieczenie oraz zaświadczenia o dochodach. Brytyjski Czerwony Krzyż dodaje kopie recept, jeśli przyjmujesz leki, oraz papierową listę ważnych numerów telefonów, by móc się skontaktować nawet bez telefonu komórkowego."
+    ]
+   },
+   {
+    "h": "Kopie papierowe: sucho i w kilku miejscach",
+    "p": [
+     "Brytyjski Czerwony Krzyż zaleca trzymać kopie ważnych dokumentów w wodoodpornej torbie. Uzasadnienie jest praktyczne: urządzenia elektryczne mogą być niedostępne, a oryginały mogą zniszczyć powódź lub pożar. Sugeruje też zapasowe klucze do domu i samochodu na wypadek ich zgubienia.",
+     "Dla dokumentów w domu Ready.gov radzi przenieść je wyżej i włożyć do wodoodpornych pojemników, by uniknąć zalania, albo trzymać drobne przedmioty w domowym sejfie chroniącym przed wodą i ogniem. Pozostałe kroki znajdziesz w poradniku o tym, co robić przy ostrzeżeniu powodziowym.",
+     "Ready.gov wymienia też ognioodporną i wodoodporną kasetkę lub sejf w domu jako miejsce na kopie papierowe. Niezależnie od wyboru, trzymaj kopie tam, gdzie każdy dorosły domownik je znajdzie."
+    ]
+   },
+   {
+    "h": "Kopia cyfrowa i co zabrać, jeśli trzeba wyjść",
+    "p": [
+     "Ready.gov zaleca przechowywanie kopii elektronicznych w formacie zabezpieczonym hasłem na wymiennym pendrivie lub zewnętrznym dysku. Trzymaj nośnik w ognioodpornej i wodoodpornej kasetce lub sejfie. Jako opcję wymienia też bezpieczną usługę w chmurze.",
+     "Poradnik bezpieczeństwa (RCB) wymienia w plecaku ewakuacyjnym dokumenty, kopie na pendrivie oraz gotówkę w różnych nominałach. Podkreśla, że plecak powinien mieć każdy domownik, także dzieci. PSP również wymienia pendrive z cyfrowymi kopiami dokumentów.",
+     "Ten sam poradnik zawiera jeszcze jedną wskazówkę: nie oddawaj dokumentów osobom, które oferują pomoc lub transport. O gotówce i kontaktach przeczytasz w naszych poradnikach o gotówce na czas blackoutu i o rodzinnym planie komunikacji."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Czy potrzebuję kopii papierowych, jeśli mam skany?",
+    "a": "Rozsądnie jest mieć jedno i drugie. Brytyjski Czerwony Krzyż radzi trzymać kopie w wodoodpornej torbie na wypadek braku urządzeń elektrycznych, a Ready.gov zaleca kopie elektroniczne zabezpieczone hasłem. Papier działa bez prądu i bez urządzeń."
+   },
+   {
+    "q": "Gdzie przechowywać kopie cyfrowe?",
+    "a": "Ready.gov zaleca pendrive lub zewnętrzny dysk zabezpieczony hasłem, trzymany w ognioodpornej i wodoodpornej kasetce lub sejfie, albo bezpieczną usługę w chmurze."
+   },
+   {
+    "q": "Czy przy ewakuacji zabierać oryginały dokumentów?",
+    "a": "Poradnik bezpieczeństwa (RCB) wymienia w plecaku ewakuacyjnym dokumenty razem z kopiami na pendrivie. Zdecyduj z góry, których oryginałów naprawdę potrzebujesz przy sobie, a resztę zabezpiecz. Ten sam poradnik radzi nie oddawać dokumentów osobom oferującym transport."
+   }
+  ]
+ }
+}
